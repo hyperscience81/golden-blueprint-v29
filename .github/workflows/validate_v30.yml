@@ -1,0 +1,36 @@
+name: Validate Golden Blueprint V30.0.8
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify-v30-stack:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run V30.0.8 Master Suite & Validate Specs
+        run: |
+          printf "4\n" | python3 golden_blueprint_v30_0_8_master.py
+          python3 -c '
+          import json
+          with open("v30_0_8_full_stack.json", "r", encoding="utf-8") as f:
+              data = json.load(f)
+          assert data["fabrication"]["seam_count"] == 0, "Seam count must be 0"
+          for test in data["verification_log"]:
+              assert test["meets_2500psi_spec"] is True, f"Failed 2500 PSI check: {test}"
+          s24 = data["layers"]["L2_midwater_compute"]["scale_24ft"]
+          s44 = data["layers"]["L2_midwater_compute"]["scale_44ft"]
+          assert s24["passes_1_2c_limit"] is True, "24ft hub exceeded 1.2C delta T"
+          assert s44["passes_1_2c_limit"] is True, "44ft hub exceeded 1.2C delta T"
+          print("ALL V30.0.8 STRUCTURAL, THERMAL & SEAMLESS CHECKS PASSED.")
+          '
