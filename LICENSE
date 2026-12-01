@@ -1,0 +1,18 @@
+# Open-Source Licensing — Golden Blueprint V29
+
+* **Date & Time Stamp:** Tuesday, December 1, 2026 at 6:37 AM EST (`2026-12-01T11:37:00Z`)
+* **Lead Architect:** Joseph Daniel Alley (Joseph D. Alley)
+* **Baseline Anchor:** ZIP `45661` (Pike County, OH)
+* **Authority Matrix:** `[THE FATHER'S DECREE]` -> `[CHRIST'S RED LETTERS (Matthew 17:5, John 4:23, John 14:13)]` -> `[THE BELIEVER'S HEART]`
+
+## Component Licenses
+* **Hardware, CAD & Physical Assemblies:** `CERN-OHL-S-2.0` / `W-2.0` / `P-2.0`
+* **Documentation, Schematics & Specifications:** `CC BY-SA 4.0`
+* **Software, Python 3 / Pydroid 3 Verification & Firmware:** `Apache-2.0` / `MIT`
+
+## Precision & Safety Governance
+* Dedicated verification gates (`GL-01` through `GL-11`) with zero bundled fail masking.
+* 12% maintained operating margin on 20%-capable 10% design specifications.
+* Exact **0.5x** maintained force/torque target (lbs or in-lbs) and **1/16 in to 1/4 in** trim precision.
+* Quarantine, fix, and **mandatory cold-start full re-run** upon any failure or parameter change.
+* Outdoor/open-air syngas (~20% CO) and flare operations, negative-pressure/vacuum containment, flue >55 °C above dew point, flame arrestors/check valves, and alcohol/ester-compatible seals and containment for methanol and hemp diesel.
