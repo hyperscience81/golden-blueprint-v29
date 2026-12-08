@@ -1,0 +1,186 @@
+{
+  "specification": {
+    "id": "DL-HCL-UNIFIED-SPEC-v1.0",
+    "title": "Unified Diamond-Au/Cu/Ag-Nano Hemp-Carbon Nesting Lattice & Hybrid Compute Architecture",
+    "principal_architect": "Joseph D. Alley",
+    "hardware_license": "CERN-OHL-S-2.0",
+    "documentation_license": "CC BY-SA 4.0",
+    "distribution_method": "direct_web_archiving"
+  },
+  "generated_utc": "2026-11-25T11:53:55Z",
+  "root_directory": "/storage/emulated/0",
+  "artifact_count": 34,
+  "artifacts": [
+    {
+      "path": "142x142.grey",
+      "size_bytes": 20164,
+      "sha256": "03b6108320fcdb16455015e7c61b292c1891245d87596454f36121f8242880f4"
+    },
+    {
+      "path": "Converter_Busbar_Bench_Assembly_Guide.pdf",
+      "size_bytes": 2320,
+      "sha256": "8ee8596669af5571e2e8f0fd75ac0063b22ebd3c29f25f9c6141bbeabd131947"
+    },
+    {
+      "path": "H2 on demand",
+      "size_bytes": 1490,
+      "sha256": "833d4d46e2c6ff67a291d046fe7da9450fbe6d239da21572e362e7134a0b4821"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 823,
+      "sha256": "e30d7dbdf60f368b333d4100a2b81109792a536f9b7319163efe6b98973ec2a7"
+    },
+    {
+      "path": "UDATED BLUEPRINT.py",
+      "size_bytes": 4853,
+      "sha256": "b137eb7de94186b42ddd5c4ff7b84b84d732dd1d7ff71b55e9330cb61181566b"
+    },
+    {
+      "path": "bloodline_migration_map.txt",
+      "size_bytes": 2059,
+      "sha256": "dd60754be8526992242e1f6a84244e9af38d656461df60e1a1cb81f3888c6105"
+    },
+    {
+      "path": "blueprint_specs.txt",
+      "size_bytes": 8958,
+      "sha256": "2735f824e8027042f1323be2dbbedb8cbdda3d2064e7019362d306471ecf19a4"
+    },
+    {
+      "path": "full_mission_telemetry_output.json",
+      "size_bytes": 6972,
+      "sha256": "81d1bcabd45012a8e360c05d9b3067a79e7a429d273094cd85b823534c87239e"
+    },
+    {
+      "path": "git_sync.sh",
+      "size_bytes": 714,
+      "sha256": "fe936bbfbf21461e238d307d4c8c8c3f2e303873d9a3da5c4e0c05863da85dfd"
+    },
+    {
+      "path": "mallinckrodt medical info.",
+      "size_bytes": 1904,
+      "sha256": "5901fdbcd4bf650cdbc388baa692f350bb55a1df35168b090f0b5c623fc5b3c2"
+    },
+    {
+      "path": "master_architecture_ledger.txt",
+      "size_bytes": 1847,
+      "sha256": "7fe8f06e4e81fb44376dd8d1d3852a2bbd5b87024be1b75605ba8e2344dad15c"
+    },
+    {
+      "path": "master_blueprint_manifest.md",
+      "size_bytes": 945,
+      "sha256": "11473679156e1ec652ab30eaa1926ddb65ff78f3da6950daecf84f6d0739e288"
+    },
+    {
+      "path": "master_optical_ledger.csv",
+      "size_bytes": 260,
+      "sha256": "0d4a2ee656d1d9d56516add60cca1855d48002933271067df33cc30e1b7a0d6f"
+    },
+    {
+      "path": "millennium_blueprint_manifest.txt",
+      "size_bytes": 6615,
+      "sha256": "1da341564258e053e772fa97ca50d822a87c06b33ec73f77e82e4bc7acc28004"
+    },
+    {
+      "path": "paper.tex",
+      "size_bytes": 234,
+      "sha256": "f603cc85f7c9b496ecf68e56415aaae810df92acd9246c5a9f4bc3bb8d9e65f6"
+    },
+    {
+      "path": "prrm39_finalized_matrix_state.npz",
+      "size_bytes": 872,
+      "sha256": "f31be93492b84e2906eccc2e20b1c00a9b3148d216d39c44c730b097c1ebad35"
+    },
+    {
+      "path": "quantum cryo.py",
+      "size_bytes": 8600,
+      "sha256": "0ef80ad422dcf7eb9a11d262049272fac33be9ee69a33990548a266c390c23da"
+    },
+    {
+      "path": "reentry_telemetry_output.json",
+      "size_bytes": 825233,
+      "sha256": "865d584535b94971df428b9c441ab8dc2ab4f79dee1c4bac8b706fdeac8528eb"
+    },
+    {
+      "path": "system_blueprint.txt",
+      "size_bytes": 2649,
+      "sha256": "b1472d95dd44d9a38f2b734c12ca3c661e308cbbb804d457c00750be1d77b391"
+    },
+    {
+      "path": "system_manifest.json",
+      "size_bytes": 1258,
+      "sha256": "31dfe69416138ee465d7d117bff3fb98ece1beab9cff601d5592a58653db385f"
+    },
+    {
+      "path": "tesla pancake.py",
+      "size_bytes": 1727,
+      "sha256": "e740f90637f963fe1d96d483044f361b327de72df8998d6fd41b21503af87054"
+    },
+    {
+      "path": "unified_simulation_results.csv",
+      "size_bytes": 489,
+      "sha256": "a0d46eaeb684ff5367250a5ed44cb2f0c42b33ab7379f5b848a710c396402be5"
+    },
+    {
+      "path": "universal_visual_cycle_01.png",
+      "size_bytes": 7970,
+      "sha256": "4d4eb6223bddf7d3477b7dd8dd4bc8288442f72cc50a845844e14413eb12e7b0"
+    },
+    {
+      "path": "universal_visual_cycle_02.png",
+      "size_bytes": 7796,
+      "sha256": "e5bf79c4332958cde5ccbce4eb08f38bd6417eae908a5940a298885a50dd10fc"
+    },
+    {
+      "path": "universal_visual_cycle_03.png",
+      "size_bytes": 7851,
+      "sha256": "2145582953fa98ad36d9d387ae63129d5904a1ca58a74b5b706a60393fa93d22"
+    },
+    {
+      "path": "universal_visual_cycle_04.png",
+      "size_bytes": 7812,
+      "sha256": "6a7261791af65e7b6f699cf5145eb9a2fc218cd8b41c590b310bb00e2815a840"
+    },
+    {
+      "path": "universal_visual_cycle_05.png",
+      "size_bytes": 7889,
+      "sha256": "bdf437f9e77f7299ae8bd8f9fda5859d7b9cc77cdbca8992777fa633eb32e999"
+    },
+    {
+      "path": "universal_visual_cycle_06.png",
+      "size_bytes": 7988,
+      "sha256": "55a08aa4859d8c176a785cf8320be5626fd368de34ea08b9d5f8ea50d266d291"
+    },
+    {
+      "path": "universal_visual_cycle_07.png",
+      "size_bytes": 7965,
+      "sha256": "f88d6814d82eb03dbdd751419ff1380769a61d89307926afd3070958c760459a"
+    },
+    {
+      "path": "universal_visual_cycle_08.png",
+      "size_bytes": 7823,
+      "sha256": "3a4a14d2191f61ee697fb90635851886fe9882b89f7776ecac1924b4656740cd"
+    },
+    {
+      "path": "universal_visual_cycle_09.png",
+      "size_bytes": 7820,
+      "sha256": "69f658a93dcc82bc1d426bb8ddaef5c83c41b68416f00dd14c38d405403b2bc3"
+    },
+    {
+      "path": "universal_visual_cycle_10.png",
+      "size_bytes": 7758,
+      "sha256": "ed0f8868b201e8bb39c88350fb80a59e937418435b908d04c1d8e284780b71c9"
+    },
+    {
+      "path": "universal_visual_cycle_11.png",
+      "size_bytes": 7743,
+      "sha256": "b2f5b73fc703afaf05d5f87be0e4d6350070437d30b2eb0256c7bd80368fe4dd"
+    },
+    {
+      "path": "universal_visual_cycle_12.png",
+      "size_bytes": 7929,
+      "sha256": "438e8557a46dbe4dd501ade6f68436c3868bdc3995efd57dfe812a65366849ce"
+    }
+  ],
+  "manifest_self_sha256": "75882ce524125e963a5322a0d49646d9fbeba1a02a42df75b0264ef00cba7bc9"
+}

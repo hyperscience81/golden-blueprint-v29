@@ -1,0 +1,20 @@
+Part_ID,Component,Material_Spec,Dimensions,Qty,Fabrication_Notes
+F-01,Main Lower Frame Rails,1.50 in Solid Stock,78.00 in L,2,Taper 32.0 in mid to 18.0 in at X=14 & X=58 in
+F-02,Upper Roll Cage / Halo Hoops,1.50 in Solid Stock,54.00 in H,2,0.25 in gusset plates at all 4 upper corners
+F-03,Structural Crossmembers,1.50 in Solid Stock,32.00 / 18.00 in,5,"Stations X = 0, 14, 36, 58, 72 in"
+D-01,Belly Pan & Engine Deck,3/8 or 7/16 in Plate,64.00 x 32.00 in,1,Continuous watertight seam-weld to F-01 rails
+B-01,Seamless Engine Tub Walls,0.25 in Plate,22.0 L x 24.0 W x 18.0 H in,4,Continuous watertight weld to D-01; open top only
+B-02,Top Sealing Lid & Flange,0.25 in Plate,23.50 x 25.50 in,1,0.50x0.25 in EPDM gasket + 4x stainless latches
+M-01,Universal 3-Cyl Slotted Rails,0.375 in Plate Channel,20.0 L x 2.5 H x 2.0 W in,2,3x (0.53x4.50 in) fore/aft slots per rail at Y=+-8.5 in
+M-02,Universal Slotted Cross-Bridges,0.375 in Plate,19.0 L x 3.5 W in,2,Dual 0.53x5.50 in lateral slots (fits 7-18 in widths)
+M-03,Poly Isolation Risers & Spacers,Polyurethane + Gr8 Steel,2.0 OD x 2.5-4.5 in H,4,Clears deep 3-cyl sumps over bottom filter port
+S-01,Rear Exhaust Bulkhead Port,Steel Sleeve + Silicone Boot,2.50 in OD x 2.00 in L,1,Welded rear wall sleeve + high-temp exhaust boot
+S-02,Recessed Oil Filter Port,Stepped Collar + Skid Cap,4.50 in Dia (0.25 in step),1,Directly under oil filter; Buna-N O-ring + flush cap
+S-03,Easy Oil Drain Assembly,Swivel + Hose + Ball Valve,3/8 NPT / 1/2 in Hose,1,Protected 1.50 in recessed pocket at rear belly edge
+A-01,Rear Solid Axle & Carrier,ATV Heavy-Duty Solid Axle,48.00 in Track (4x110/156),1,"Twin-row billet carrier, brake rotor, sprocket hub"
+A-02,Front Straight Axle Assembly,ATV 4x4 Solid Front End,48.00 in Track (4x110/156),1,Matched final drive ratio + welded 4-link/shock tabs
+T-01,4x4 Transfer Jackshaft,4140 Splined Steel Shaft,14.00 mm 12T / 6202-2RS,1,Equal ratio front/rear output + sealed bulkhead bearing
+L-01,Lower 4-Link Control Arms,1.25 in DOM / 1/2 Heim,20.00 in Eye-to-Eye,4,Parallel frame-to-axle lower mounts (front & rear)
+L-02,Upper Triangulated Links,1.00 in DOM / 1/2 Heim,16.50 in Eye-to-Eye,4,Triangulated 28 deg inward to prevent lateral axle shift
+C-01,Coil-Over Off-Road Shocks,Nitrogen ATV Coil-Overs,14.00 in Eye-to-Eye,4,Mounted at 18 deg inward angle; 4.5 in wheel travel
+ST-01,Steering Rack & Tie Rods,Manual Rack + 5/8 Tie Rods,14.0 in Rack / 15.5 in Rods,1,Mounted at X=6.5 in; 11.5 deg Ackermann arm angle

@@ -1,0 +1,3 @@
+Timestamp_UTC,System_Mode,Laser_Wavelength_nm,Spatial_Coordinate_X,Spatial_Coordinate_Y,Spatial_Coordinate_Z,Resonance_Veracity_Score
+1794008760500056953,MICROSCOPE,532,24.044,44.022,12.0,1.0000
+1794008760500780651,TELESCOPE,637,108.24,204.44,88.022,0.9998

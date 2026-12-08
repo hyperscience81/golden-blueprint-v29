@@ -1,0 +1,39 @@
+def audit_micro_aperture_range(flow_rate_cfh):
+    """
+    Evaluates linear gas velocity across the 0.02 to 0.04 inch drill index
+    to ensure absolute compliance with pure hydrogen safety barriers.
+    """
+    import math
+    
+    # Target drill parameters in inches
+    drill_sizes = [0.02, 0.03, 0.04]
+    mm_per_inch = 25.4
+    h2_critical_velocity_ms = 2.5  # Flashback limit
+    
+    # Convert volumetric flow (CFH) to cubic meters per second
+    flow_m3_s = (flow_rate_cfh * 0.0283168) / 3600.0
+    
+    audit_results = {}
+    
+    for size in drill_sizes:
+        # Convert inches to meters for cross-sectional area calculation
+        diameter_meters = (size * mm_per_inch) / 1000.0
+        area_m2 = math.pi * ((diameter_meters / 2.0) ** 2)
+        
+        # Calculate resulting needle velocity
+        velocity_ms = flow_m3_s / area_m2
+        safety_margin = velocity_ms / h2_critical_velocity_ms
+        
+        audit_results[f"jet_{size}_inch"] = {
+            "metric_diameter_mm": round(diameter_meters * 1000.0, 3),
+            "calculated_velocity_ms": round(velocity_ms, 2),
+            "safety_margin_factor": round(safety_margin, 2),
+            "containment_status": "SECURE_STREAM" if safety_margin >= 1.5 else "REDUCE_FLOW"
+        }
+        
+    return audit_results
+
+# Execute safety sweep for a single home burner port pulling 4.5 CFH on-demand
+aperture_telemetry = audit_micro_aperture_range(flow_rate_cfh=4.5)
+import pprint
+pprint.pprint(aperture_telemetry)

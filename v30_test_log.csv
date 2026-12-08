@@ -1,0 +1,5 @@
+timestamp_utc,test_name,material_zone,recorded_failure_psi,failure_mode,safety_factor_1800ft,margin_vs_2500psi,meets_2500psi_spec
+2026-12-01T19:12:56Z,Coupon_01_1.5in_Cell,1.5in Sphere + HC-SiC,3150.0,Syntactic corner shear,3.93,1.26,True
+2026-12-01T19:12:56Z,Coupon_02_3.0in_Cell,3.0in Sphere + HC-SiC,4420.0,Triaxial matrix yield,5.52,1.77,True
+2026-12-01T19:12:56Z,Subscale_03_Monolith,Monolithic Beta-SiC,3380.0,Uniform micro-yield,4.22,1.35,True
+2026-12-01T19:12:56Z,Interface_04_Collar,CoSintered SiC + FFKM,2810.0,Collar hoop micro-yield,3.51,1.12,True

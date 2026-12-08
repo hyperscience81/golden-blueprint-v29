@@ -1,0 +1,155 @@
+{
+  "release_tag": "v30.0.8-HEX-HC-MASTER-ALL-IN-ONE",
+  "timestamp_utc": "2026-12-01T19:31:06Z",
+  "licenses": {
+    "hardware": "CERN-OHL-P-2.0",
+    "software": "Apache-2.0",
+    "documentation": "CC-BY-4.0"
+  },
+  "fabrication": {
+    "method": "Monolithic_Continuous_Filament_Wound_CoSintered",
+    "seam_count": 0,
+    "transition": "15deg_Parabolic_Core_Taper",
+    "outer_skin": "Monolithic_LSI_CVI_Beta_SiC"
+  },
+  "graded_cores": {
+    "standard_1_5in": {
+      "zone_label": "Standard_1.5in_Core",
+      "core_cell_in": 1.5,
+      "sphere_dia_in": 1.5,
+      "outer_beta_sic_in": 0.1875,
+      "inner_graphite_in": 0.1875,
+      "total_wall_in": 1.875,
+      "solid_sphere_vol_in3": 1.7671,
+      "syntactic_fill_in3": 1.6079,
+      "applied_locations": [
+        "L2_Mid_Span_Panels",
+        "L3_Stingray_Wings"
+      ]
+    },
+    "high_stress_3_0in": {
+      "zone_label": "High_Stress_3.0in_Core",
+      "core_cell_in": 3.0,
+      "sphere_dia_in": 3.0,
+      "outer_beta_sic_in": 0.375,
+      "inner_graphite_in": 0.375,
+      "total_wall_in": 3.75,
+      "solid_sphere_vol_in3": 14.1372,
+      "syntactic_fill_in3": 12.8628,
+      "applied_locations": [
+        "L2_Saddle_And_Bosses",
+        "L1_2500ft_H2_Hull",
+        "L3_Spine"
+      ]
+    }
+  },
+  "layers": {
+    "L1_deep_storage": {
+      "system": "2500ft_Subsea_H2_Reservoir",
+      "depth_ft": 2500,
+      "ambient_psi": 1110,
+      "interface": "Geodesic_Bell_Mouth_Concentric_SiC_Riser"
+    },
+    "L2_midwater_compute": {
+      "system": "1800ft_Seamless_Dual_Hex_Hub",
+      "depth_ft": 1800,
+      "ambient_psi": 801,
+      "max_rated_psi": 2500,
+      "scale_24ft": {
+        "flat_width_ft": 24.0,
+        "length_ft": 24.0,
+        "wetted_area_ft2": 5507.1,
+        "displaced_vol_ft3": 22507.2,
+        "seawater_lift_lbs": 1446090.1,
+        "hull_dry_weight_lbs": 121844.4,
+        "available_payload_tons": 662.12,
+        "compute_load_mw": 0.35,
+        "exterior_delta_t_c": 1.052,
+        "passes_1_2c_limit": true,
+        "bom_spheres_1_5in": 281963,
+        "bom_spheres_3_0in": 17622,
+        "bom_syntactic_ft3": 393.53
+      },
+      "scale_44ft": {
+        "flat_width_ft": 44.0,
+        "length_ft": 44.0,
+        "wetted_area_ft2": 18509.9,
+        "displaced_vol_ft3": 138690.4,
+        "seawater_lift_lbs": 8910860.5,
+        "hull_dry_weight_lbs": 409532.5,
+        "available_payload_tons": 4250.66,
+        "compute_load_mw": 1.2,
+        "exterior_delta_t_c": 1.074,
+        "passes_1_2c_limit": true,
+        "bom_spheres_1_5in": 947709,
+        "bom_spheres_3_0in": 59231,
+        "bom_syntactic_ft3": 1322.72
+      }
+    },
+    "L2_power_bus": {
+      "system": "Marine_And_Riverine_Induction_Turbines",
+      "output_mw": "0.40 - 1.50 MW continuous HVDC"
+    },
+    "L3_surface_transit": {
+      "system": "24ft_Stingray_Hydrofoil_Sub",
+      "hull_penetrations": 0
+    },
+    "L4_stratospheric": {
+      "system": "Dynamic_Soaring_Solar_Drone_Relay",
+      "altitude_ft": 65000
+    },
+    "L5_orbital": {
+      "system": "Solar_Sail_Optical_Telemetry_Node",
+      "optical_link": {
+        "wavelength_nm": 1550,
+        "slant_range_km": 1000.0,
+        "rx_power_dbm": -2.26,
+        "throughput": "10 Gbps Duplex Optical",
+        "link_margin_db": 33.74,
+        "viable": true
+      }
+    }
+  },
+  "verification_log": [
+    {
+      "timestamp_utc": "2026-12-01T19:12:56Z",
+      "test_name": "Coupon_01_1.5in_Cell",
+      "material_zone": "1.5in Sphere + HC-SiC",
+      "recorded_failure_psi": 3150.0,
+      "failure_mode": "Syntactic corner shear",
+      "safety_factor_1800ft": 3.93,
+      "margin_vs_2500psi": 1.26,
+      "meets_2500psi_spec": true
+    },
+    {
+      "timestamp_utc": "2026-12-01T19:12:56Z",
+      "test_name": "Coupon_02_3.0in_Cell",
+      "material_zone": "3.0in Sphere + HC-SiC",
+      "recorded_failure_psi": 4420.0,
+      "failure_mode": "Triaxial matrix yield",
+      "safety_factor_1800ft": 5.52,
+      "margin_vs_2500psi": 1.77,
+      "meets_2500psi_spec": true
+    },
+    {
+      "timestamp_utc": "2026-12-01T19:12:56Z",
+      "test_name": "Subscale_03_Monolith",
+      "material_zone": "Monolithic Beta-SiC",
+      "recorded_failure_psi": 3380.0,
+      "failure_mode": "Uniform micro-yield",
+      "safety_factor_1800ft": 4.22,
+      "margin_vs_2500psi": 1.35,
+      "meets_2500psi_spec": true
+    },
+    {
+      "timestamp_utc": "2026-12-01T19:12:56Z",
+      "test_name": "Interface_04_Collar",
+      "material_zone": "CoSintered SiC + FFKM",
+      "recorded_failure_psi": 2810.0,
+      "failure_mode": "Collar hoop micro-yield",
+      "safety_factor_1800ft": 3.51,
+      "margin_vs_2500psi": 1.12,
+      "meets_2500psi_spec": true
+    }
+  ]
+}

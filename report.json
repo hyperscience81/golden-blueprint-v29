@@ -1,0 +1,11 @@
+{
+  "anchor": "Pike County, OH 45661",
+  "links": {
+    "ORIG-MTR24-AGAU": {
+      "attempts": 1,
+      "status": "LOCKED_6D",
+      "value": 7.4576
+    }
+  },
+  "runner": "OFFLINE_BUNDLE_CHECK"
+}
